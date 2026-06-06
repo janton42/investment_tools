@@ -1,0 +1,8 @@
+[project]
+name = "investment_tools"
+version = "0.1.0"
+description = "Investment analysis tools."
+authors = [
+    {name = "Jeff Stock",email = "jantonstock@gmail.com"}
+]
+
