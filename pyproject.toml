@@ -1,8 +1,25 @@
-[project]
-name = "investment_tools"
+[tool.poetry]
+name = "investment-tools"
 version = "0.1.0"
 description = "Investment analysis tools."
 authors = [
-    {name = "Jeff Stock",email = "jantonstock@gmail.com"}
+    "Jeff Stock <jantonstock@gmail.com>"
+]
+repository = "https://github.com/janton42/stock_utils"
+keywords = ["utilities", "investments", "analysis"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU License",
+    "Programming Language :: Python :: 3.13",
+]
+license = "GNU"
+readme = "README.md"
+packages = [
+    {include="investment_tools", from = "src" },
+]
+
+include = [
+  "src/investment_tools/static/**"
 ]
 
